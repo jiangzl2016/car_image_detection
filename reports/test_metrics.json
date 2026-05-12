@@ -1,0 +1,20 @@
+{
+  "overall_acc": 0.999,
+  "macro_f1": 0.9990005906172733,
+  "per_class_acc": {
+    "Toyota_Camry": 1.0,
+    "Toyota_Corolla": 0.998,
+    "Toyota_Corolla_EX": 0.994,
+    "Buick_LaCrosse": 1.0,
+    "Volkswagen_Magotan": 1.0,
+    "Audi_A4": 1.0,
+    "Nissan_Sylphy": 1.0,
+    "Nissan_Tiida": 1.0,
+    "Honda_Accord": 1.0,
+    "Ford_Focus": 0.998
+  },
+  "checkpoint_meta": {
+    "epoch": 1,
+    "val_acc": 1.0
+  }
+}
