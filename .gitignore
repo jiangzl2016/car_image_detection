@@ -10,9 +10,6 @@ __pycache__/
 # Dataset (大数据集，~2GB，不入库)
 CV-车辆检测/
 
-# 训练产物 (90 MB，可通过 `python -m src.train` 重生成)
-checkpoints/*.pt
-
 # 体积较大或冗长的可再生 artifacts
 reports/predictions.csv
 reports/train_run.log
